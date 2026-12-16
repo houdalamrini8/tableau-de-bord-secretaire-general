@@ -106,6 +106,6 @@ tableau-de-bord-secretaire-general/
 
 **Houda Lamrini**
 📍 Maroc
-🔗 [LinkedIn](https://www.linkedin.com/in/ton-profil) · 📧 ton.email@exemple.com
+🔗 [LinkedIn](www.linkedin.com/in/houda-lamrini-54467239b) · 📧 houdalamrini4@gmail.com
 
 ⭐ N'hésitez pas à laisser une étoile ou à me faire un retour !
