@@ -8,16 +8,16 @@ Il permet au décideur de suivre en quelques secondes le **courrier**, les **ré
 ## 🖼️ Aperçu
 
 ### 1. Synthèse
-![Synthèse](images/1-synthese.png)
+![Synthèse](images/synthese.png)
 
 ### 2. Suivi du courrier
-![Suivi du courrier](images/2-courrier.png)
+![Suivi du courrier](images/courrier.png)
 
 ### 3. Réclamations des citoyens
-![Réclamations](images/3-reclamations.png)
+![Réclamations](images/reclamations.png)
 
 ### 4. Projets de développement
-![Projets](images/4-projets.png)
+![Projets](images/projets.png)
 
 ---
 
@@ -90,10 +90,10 @@ L'objectif est de **centraliser ces informations dans un seul rapport**, avec de
 tableau-de-bord-secretaire-general/
 ├── README.md
 └── images/
-    ├── 1-synthese.png
-    ├── 2-courrier.png
-    ├── 3-reclamations.png
-    └── 4-projets.png
+    ├── synthese.png
+    ├── courrier.png
+    ├── reclamations.png
+    └── projets.png
 ```
 
 ---
@@ -106,6 +106,6 @@ tableau-de-bord-secretaire-general/
 
 **Houda Lamrini**
 📍 Maroc
-🔗 [LinkedIn](www.linkedin.com/in/houda-lamrini-54467239b) · 📧 houdalamrini4@gmail.com
+🔗 [LinkedIn](https://www.linkedin.com/in/ton-profil) · 📧 ton.email@exemple.com
 
 ⭐ N'hésitez pas à laisser une étoile ou à me faire un retour !
